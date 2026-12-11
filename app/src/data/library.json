@@ -2068,21 +2068,6 @@
     "src": "/games/angry-birds-space.html"
   },
   {
-    "id": "animal-crossing-game-cube-port",
-    "title": "Animal Crossing Game Cube Port",
-    "description": "Play Animal Crossing Game Cube Port in your browser.",
-    "category": "Casual",
-    "tags": [
-      "crossing",
-      "animal",
-      "casual",
-      "game"
-    ],
-    "addedAt": "2026-11-21T05:02:29.000Z",
-    "popularity": 69,
-    "src": "/games/animal-crossing-game-cube-port.html"
-  },
-  {
     "id": "ant-art-tycoon",
     "title": "Ant Art Tycoon",
     "description": "Play Ant Art Tycoon in your browser.",
@@ -2138,21 +2123,6 @@
     "addedAt": "2026-11-21T05:02:29.000Z",
     "popularity": 66,
     "src": "/games/arcade-volley.html"
-  },
-  {
-    "id": "archery-world-tour",
-    "title": "Archery World Tour",
-    "description": "Play Archery World Tour in your browser.",
-    "category": "Casual",
-    "tags": [
-      "tour",
-      "archery",
-      "world",
-      "casual"
-    ],
-    "addedAt": "2026-11-21T05:02:29.000Z",
-    "popularity": 73,
-    "src": "/games/archery-world-tour.html"
   },
   {
     "id": "archesspelago",
@@ -2575,20 +2545,6 @@
     "src": "/games/battles.html"
   },
   {
-    "id": "berry-snake",
-    "title": "Berry Snake",
-    "description": "Play Berry Snake in your browser.",
-    "category": "Casual",
-    "tags": [
-      "berry",
-      "casual",
-      "snake"
-    ],
-    "addedAt": "2026-11-21T05:02:29.000Z",
-    "popularity": 73,
-    "src": "/games/berry-snake.html"
-  },
-  {
     "id": "big-flappy-tower-tiny-square",
     "title": "Big Flappy Tower Tiny Square",
     "description": "Play Big Flappy Tower Tiny Square in your browser.",
@@ -2688,21 +2644,6 @@
     "addedAt": "2026-11-21T05:02:29.000Z",
     "popularity": 74,
     "src": "/games/blaze-drifter.html"
-  },
-  {
-    "id": "block-blast-2",
-    "title": "Block Blast 2",
-    "description": "Play Block Blast 2 in your browser.",
-    "category": "Casual",
-    "tags": [
-      "2",
-      "blast",
-      "casual",
-      "block"
-    ],
-    "addedAt": "2026-11-21T05:02:29.000Z",
-    "popularity": 68,
-    "src": "/games/block-blast-2.html"
   },
   {
     "id": "block-the-pig",
@@ -2919,20 +2860,6 @@
     "src": "/games/brawl-stars-remake.html"
   },
   {
-    "id": "brick-patch",
-    "title": "Brick Patch",
-    "description": "Play Brick Patch in your browser.",
-    "category": "Casual",
-    "tags": [
-      "casual",
-      "patch",
-      "brick"
-    ],
-    "addedAt": "2026-11-21T05:02:29.000Z",
-    "popularity": 84,
-    "src": "/games/brick-patch.html"
-  },
-  {
     "id": "bridge-race",
     "title": "Bridge Race",
     "description": "Play Bridge Race in your browser.",
@@ -2976,21 +2903,6 @@
     "src": "/games/bubble-shooter-pirate.html"
   },
   {
-    "id": "bubble-tanks-tower-defense",
-    "title": "Bubble Tanks Tower Defense",
-    "description": "Play Bubble Tanks Tower Defense in your browser.",
-    "category": "Strategy",
-    "tags": [
-      "bubble",
-      "tower",
-      "tanks",
-      "strategy"
-    ],
-    "addedAt": "2026-11-21T05:02:29.000Z",
-    "popularity": 68,
-    "src": "/games/bubble-tanks-tower-defense.html"
-  },
-  {
     "id": "buildnowgg",
     "title": "Buildnowgg",
     "description": "Play Buildnowgg in your browser.",
@@ -3032,21 +2944,6 @@
     "src": "/games/call-of-battle.html"
   },
   {
-    "id": "cannon-balls-3d",
-    "title": "Cannon Balls 3d",
-    "description": "Play Cannon Balls 3d in your browser.",
-    "category": "Casual",
-    "tags": [
-      "casual",
-      "cannon",
-      "balls",
-      "3d"
-    ],
-    "addedAt": "2026-11-21T05:02:29.000Z",
-    "popularity": 65,
-    "src": "/games/cannon-balls-3d.html"
-  },
-  {
     "id": "car-crash-3",
     "title": "Car Crash 3",
     "description": "Play Car Crash 3 in your browser.",
@@ -3060,21 +2957,6 @@
     "addedAt": "2026-11-21T05:02:29.000Z",
     "popularity": 78,
     "src": "/games/car-crash-3.html"
-  },
-  {
-    "id": "car-king-arena",
-    "title": "Car King Arena",
-    "description": "Play Car King Arena in your browser.",
-    "category": "Racing",
-    "tags": [
-      "king",
-      "car",
-      "racing",
-      "arena"
-    ],
-    "addedAt": "2026-11-21T05:02:29.000Z",
-    "popularity": 66,
-    "src": "/games/car-king-arena.html"
   },
   {
     "id": "car-ramp-vs-police-chase",
@@ -3437,21 +3319,6 @@
     "src": "/games/cyberbung-racing.html"
   },
   {
-    "id": "dandys-world-clicker",
-    "title": "Dandys World Clicker",
-    "description": "Play Dandys World Clicker in your browser.",
-    "category": "Strategy",
-    "tags": [
-      "clicker",
-      "strategy",
-      "world",
-      "dandys"
-    ],
-    "addedAt": "2026-11-21T05:02:29.000Z",
-    "popularity": 68,
-    "src": "/games/dandys-world-clicker.html"
-  },
-  {
     "id": "dash-arena",
     "title": "Dash Arena",
     "description": "Play Dash Arena in your browser.",
@@ -3579,21 +3446,6 @@
     "src": "/games/dragon-ball-z.html"
   },
   {
-    "id": "dragon-ball-z---devolution",
-    "title": "Dragon Ball Z: Devolution",
-    "description": "Play Dragon Ball Z: Devolution in your browser.",
-    "category": "Casual",
-    "tags": [
-      "dragon",
-      "z",
-      "casual",
-      "ball"
-    ],
-    "addedAt": "2026-11-21T05:02:29.000Z",
-    "popularity": 68,
-    "src": "/games/dragon-ball-z---devolution.html"
-  },
-  {
     "id": "dragon-ball-z---supersonic-warriors",
     "title": "Dragon Ball Z: Supersonic Warriors",
     "description": "Play Dragon Ball Z: Supersonic Warriors in your browser.",
@@ -3622,21 +3474,6 @@
     "addedAt": "2026-11-21T05:02:29.000Z",
     "popularity": 80,
     "src": "/games/dragon-ball-z---supersonic-warriors-2.html"
-  },
-  {
-    "id": "dragon-ball-z-2",
-    "title": "Dragon Ball Z 2",
-    "description": "Play Dragon Ball Z 2 in your browser.",
-    "category": "Casual",
-    "tags": [
-      "dragon",
-      "z",
-      "casual",
-      "ball"
-    ],
-    "addedAt": "2026-11-21T05:02:29.000Z",
-    "popularity": 68,
-    "src": "/games/dragon-ball-z-2.html"
   },
   {
     "id": "flood-runner",
@@ -3712,35 +3549,6 @@
     "src": "/games/golf-battle.html"
   },
   {
-    "id": "lode-runner",
-    "title": "Lode Runner",
-    "description": "Play Lode Runner in your browser.",
-    "category": "Casual",
-    "tags": [
-      "lode",
-      "casual",
-      "runner"
-    ],
-    "addedAt": "2026-11-21T05:02:29.000Z",
-    "popularity": 69,
-    "src": "/games/lode-runner.html"
-  },
-  {
-    "id": "mage-tower-idle-defense",
-    "title": "Mage Tower Idle Defense",
-    "description": "Play Mage Tower Idle Defense in your browser.",
-    "category": "Strategy",
-    "tags": [
-      "idle",
-      "strategy",
-      "mage",
-      "tower"
-    ],
-    "addedAt": "2026-11-21T05:02:29.000Z",
-    "popularity": 67,
-    "src": "/games/mage-tower-idle-defense.html"
-  },
-  {
     "id": "marvel-super-heroes-vs-street-fighter",
     "title": "Marvel Super Heroes vs. Street Fighter",
     "description": "Play Marvel Super Heroes vs. Street Fighter in your browser.",
@@ -3799,34 +3607,6 @@
     "addedAt": "2026-11-21T05:02:29.000Z",
     "popularity": 85,
     "src": "/games/pokemon-tower-defense.html"
-  },
-  {
-    "id": "road-runner",
-    "title": "Road Runner",
-    "description": "Play Road Runner in your browser.",
-    "category": "Racing",
-    "tags": [
-      "runner",
-      "racing",
-      "road"
-    ],
-    "addedAt": "2026-11-21T05:02:29.000Z",
-    "popularity": 69,
-    "src": "/games/road-runner.html"
-  },
-  {
-    "id": "s-basics",
-    "title": "Baldi's Basics",
-    "description": "Play Baldi's Basics in your browser.",
-    "category": "Casual",
-    "tags": [
-      "casual",
-      "basics",
-      "s"
-    ],
-    "addedAt": "2026-11-21T05:02:29.000Z",
-    "popularity": 81,
-    "src": "/games/s-basics.html"
   },
   {
     "id": "s-nightmare",
@@ -3960,22 +3740,6 @@
     "src": "/games/zombie-rush.html"
   },
   {
-    "id": "ragdollarchers",
-    "title": "Ragdoll Archers",
-    "description": "Draw back your bow and shoot your opponent into a ragdoll! Compete in physics-based archery battles where every shot sends your enemy flying.",
-    "category": "Action",
-    "tags": [
-      "archery",
-      "ragdoll",
-      "physics",
-      "shooting",
-      "multiplayer"
-    ],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 88,
-    "src": "/games/ragdollarchers.html"
-  },
-  {
     "id": "archeryworldtour",
     "title": "Archery World Tour",
     "description": "Travel the world and compete in archery tournaments. Aim carefully, adjust for wind, and hit bullseyes across dozens of unique stages.",
@@ -4038,16 +3802,6 @@
     "src": "/games/bubbletanks3.html"
   },
   {
-    "id": "bouncybasketball",
-    "title": "Bouncy Basketball",
-    "description": "Play Bouncy Basketball for free in your browser.",
-    "category": "Sports",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/bouncybasketball.html"
-  },
-  {
     "id": "bubbletankstowerdefense",
     "title": "Bubble Tanks Tower Defense",
     "description": "Play Bubble Tanks Tower Defense for free in your browser.",
@@ -4100,16 +3854,6 @@
     "addedAt": "2024-11-21T00:00:00.000Z",
     "popularity": 70,
     "src": "/games/minecraftcasesim.html"
-  },
-  {
-    "id": "marvelsuperheroesvsstreetfighter",
-    "title": "Marvel Super Heroes vs Street Fighter",
-    "description": "Play Marvel Super Heroes vs Street Fighter for free in your browser.",
-    "category": "Multiplayer",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/marvelsuperheroesvsstreetfighter.html"
   },
   {
     "id": "needforspeedcarbonownthecity",
@@ -4174,16 +3918,6 @@
     "src": "/games/learntofly2hacked.html"
   },
   {
-    "id": "basketballlegends2020",
-    "title": "Basketball Legends 2020",
-    "description": "Play Basketball Legends 2020 for free in your browser.",
-    "category": "Sports",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/basketballlegends2020.html"
-  },
-  {
     "id": "streetfighter2championedition",
     "title": "Street Fighter 2 - Champion Edition",
     "description": "Play Street Fighter 2 - Champion Edition for free in your browser.",
@@ -4204,16 +3938,6 @@
     "addedAt": "2024-11-21T00:00:00.000Z",
     "popularity": 70,
     "src": "/games/mrracercarracing.html"
-  },
-  {
-    "id": "bigtowertinysquare2",
-    "title": "Big Tower Tiny Square 2",
-    "description": "Play Big Tower Tiny Square 2 for free in your browser.",
-    "category": "Arcade",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/bigtowertinysquare2.html"
   },
   {
     "id": "sharingteenagemutantninjaturtles2turtlesintime",
@@ -4276,28 +4000,6 @@
     "src": "/games/gunknight.html"
   },
   {
-    "id": "idleminertycoon",
-    "title": "Idle Miner Tycoon",
-    "description": "Play Idle Miner Tycoon for free in your browser.",
-    "category": "Strategy",
-    "tags": [
-      "idle"
-    ],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/idleminertycoon.html"
-  },
-  {
-    "id": "basketslamdunk2",
-    "title": "Basket Slam Dunk 2",
-    "description": "Play Basket Slam Dunk 2 for free in your browser.",
-    "category": "Sports",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/basketslamdunk2.html"
-  },
-  {
     "id": "hero3flyingrobot",
     "title": "Hero 3: Flying Robot",
     "description": "Play Hero 3: Flying Robot for free in your browser.",
@@ -4348,16 +4050,6 @@
     "src": "/games/papermarioallbossesin1battle.html"
   },
   {
-    "id": "basketballstars",
-    "title": "Basketball Stars",
-    "description": "Play Basketball Stars for free in your browser.",
-    "category": "Sports",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/basketballstars.html"
-  },
-  {
     "id": "pixelquestthelostidols",
     "title": "Pixel Quest - the Lost Idols",
     "description": "Play Pixel Quest - the Lost Idols for free in your browser.",
@@ -4386,16 +4078,6 @@
     "addedAt": "2024-11-21T00:00:00.000Z",
     "popularity": 70,
     "src": "/games/advancewarsdualstrike.html"
-  },
-  {
-    "id": "basketbattle",
-    "title": "Basket Battle",
-    "description": "Play Basket Battle for free in your browser.",
-    "category": "Sports",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/basketbattle.html"
   },
   {
     "id": "streetfighter34rdstrike",
@@ -4440,16 +4122,6 @@
     "src": "/games/rocketknightadventures.html"
   },
   {
-    "id": "balloonfight",
-    "title": "Balloon Fight",
-    "description": "Play Balloon Fight for free in your browser.",
-    "category": "Action",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/balloonfight.html"
-  },
-  {
     "id": "sprunkiclicker",
     "title": "Sprunki Clicker",
     "description": "Play Sprunki Clicker for free in your browser.",
@@ -4472,16 +4144,6 @@
     "src": "/games/megamanthesequelwarsepisodered.html"
   },
   {
-    "id": "dragonballz",
-    "title": "Dragon Ball Z",
-    "description": "Play Dragon Ball Z for free in your browser.",
-    "category": "Action",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/dragonballz.html"
-  },
-  {
     "id": "legoindianajonestheoriginaladventures",
     "title": "Lego Indiana Jones - the Original Adventures",
     "description": "Play Lego Indiana Jones - the Original Adventures for free in your browser.",
@@ -4492,16 +4154,6 @@
     "addedAt": "2024-11-21T00:00:00.000Z",
     "popularity": 70,
     "src": "/games/legoindianajonestheoriginaladventures.html"
-  },
-  {
-    "id": "bigicetowertinysquare",
-    "title": "Big Ice Tower Tiny Square",
-    "description": "Play Big Ice Tower Tiny Square for free in your browser.",
-    "category": "Arcade",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/bigicetowertinysquare.html"
   },
   {
     "id": "minecraftbeta13",
@@ -4554,16 +4206,6 @@
     "addedAt": "2024-11-21T00:00:00.000Z",
     "popularity": 70,
     "src": "/games/finalfight30thanniversary.html"
-  },
-  {
-    "id": "floodrunner2",
-    "title": "Flood Runner 2",
-    "description": "Play Flood Runner 2 for free in your browser.",
-    "category": "Casual",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/floodrunner2.html"
   },
   {
     "id": "kengriffeyjrpresentsmajorleaguebaseball",
@@ -4656,26 +4298,6 @@
     "addedAt": "2024-11-21T00:00:00.000Z",
     "popularity": 70,
     "src": "/games/supermario64thehiddenstars.html"
-  },
-  {
-    "id": "floodrunner",
-    "title": "Flood Runner",
-    "description": "Play Flood Runner for free in your browser.",
-    "category": "Casual",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/floodrunner.html"
-  },
-  {
-    "id": "basketballsuperstars",
-    "title": "Basketball Superstars",
-    "description": "Play Basketball Superstars for free in your browser.",
-    "category": "Sports",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/basketballsuperstars.html"
   },
   {
     "id": "fridaynightfunkinvsherobrineblockymyths",
@@ -4788,16 +4410,6 @@
     "src": "/games/gameandwatchgallery3.html"
   },
   {
-    "id": "floodrunner3",
-    "title": "Flood Runner 3",
-    "description": "Play Flood Runner 3 for free in your browser.",
-    "category": "Casual",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/floodrunner3.html"
-  },
-  {
     "id": "allnightnipponsupermariobros",
     "title": "All night nippon super mario bros",
     "description": "Play All night nippon super mario bros for free in your browser.",
@@ -4816,18 +4428,6 @@
     "addedAt": "2024-11-21T00:00:00.000Z",
     "popularity": 70,
     "src": "/games/megamanbattlenetwork5teamprotoman.html"
-  },
-  {
-    "id": "pokemontowerdefense",
-    "title": "Pokemon Tower Defense",
-    "description": "Play Pokemon Tower Defense for free in your browser.",
-    "category": "Strategy",
-    "tags": [
-      "defense"
-    ],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/pokemontowerdefense.html"
   },
   {
     "id": "supermario64ocarinaoftime",
@@ -4920,16 +4520,6 @@
     "src": "/games/metalsonichyperdrive.html"
   },
   {
-    "id": "dragonballzsupersonicwarriors",
-    "title": "Dragon Ball Z - Supersonic Warriors",
-    "description": "Play Dragon Ball Z - Supersonic Warriors for free in your browser.",
-    "category": "Adventure",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/dragonballzsupersonicwarriors.html"
-  },
-  {
     "id": "sonicandthefallingstar",
     "title": "Sonic And The Falling Star",
     "description": "Play Sonic And The Falling Star for free in your browser.",
@@ -4980,16 +4570,6 @@
     "src": "/games/mariokart64ampedup.html"
   },
   {
-    "id": "sonicclassicheroes",
-    "title": "Sonic Classic Heroes",
-    "description": "Play Sonic Classic Heroes for free in your browser.",
-    "category": "Adventure",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/sonicclassicheroes.html"
-  },
-  {
     "id": "funnybattlesimulator2",
     "title": "Funny Battle Simulator 2",
     "description": "Play Funny Battle Simulator 2 for free in your browser.",
@@ -5008,18 +4588,6 @@
     "addedAt": "2024-11-21T00:00:00.000Z",
     "popularity": 70,
     "src": "/games/finalfantasysonicxepisode2.html"
-  },
-  {
-    "id": "dragonballadvancedadventure",
-    "title": "Dragon Ball Advanced Adventure",
-    "description": "Play Dragon Ball Advanced Adventure for free in your browser.",
-    "category": "Adventure",
-    "tags": [
-      "adventure"
-    ],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/dragonballadvancedadventure.html"
   },
   {
     "id": "megamanbattlenetwork2",
@@ -5050,16 +4618,6 @@
     "addedAt": "2024-11-21T00:00:00.000Z",
     "popularity": 70,
     "src": "/games/legendofzeldatheoracleofseasons.html"
-  },
-  {
-    "id": "bigflappytowertinysquare",
-    "title": "Big Flappy Tower Tiny Square",
-    "description": "Play Big Flappy Tower Tiny Square for free in your browser.",
-    "category": "Casual",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/bigflappytowertinysquare.html"
   },
   {
     "id": "levelupmariominigamesmayhem",
@@ -5122,16 +4680,6 @@
     "src": "/games/agameaboutballswithweapons.html"
   },
   {
-    "id": "bubbleshooter",
-    "title": "Bubble Shooter",
-    "description": "Play Bubble Shooter for free in your browser.",
-    "category": "Action",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/bubbleshooter.html"
-  },
-  {
     "id": "fnffunkinforhiredorklysonic",
     "title": "FNF Funkin For Hire Dorkly Sonic",
     "description": "Play FNF Funkin For Hire Dorkly Sonic for free in your browser.",
@@ -5172,26 +4720,6 @@
     "addedAt": "2024-11-21T00:00:00.000Z",
     "popularity": 70,
     "src": "/games/sonicrushadventure.html"
-  },
-  {
-    "id": "bigneontowertinysquare",
-    "title": "Big Neon Tower Tiny Square",
-    "description": "Play Big Neon Tower Tiny Square for free in your browser.",
-    "category": "Arcade",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/bigneontowertinysquare.html"
-  },
-  {
-    "id": "bubbleshooterpirate",
-    "title": "Bubble Shooter Pirate",
-    "description": "Play Bubble Shooter Pirate for free in your browser.",
-    "category": "Action",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/bubbleshooterpirate.html"
   },
   {
     "id": "idleidlegamedev",
@@ -5244,16 +4772,6 @@
     "addedAt": "2024-11-21T00:00:00.000Z",
     "popularity": 70,
     "src": "/games/maddenfootball64.html"
-  },
-  {
-    "id": "spacewarsbattleground",
-    "title": "Space Wars BattleGround",
-    "description": "Play Space Wars BattleGround for free in your browser.",
-    "category": "Action",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/spacewarsbattleground.html"
   },
   {
     "id": "legendofzeldathelinksawakening",
@@ -5370,16 +4888,6 @@
     "src": "/games/marioluigisuperstarsaga.html"
   },
   {
-    "id": "countmastersstickmangames",
-    "title": "Count Masters: Stickman Games",
-    "description": "Play Count Masters: Stickman Games for free in your browser.",
-    "category": "Arcade",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/countmastersstickmangames.html"
-  },
-  {
     "id": "supermarioland2dx",
     "title": "Super Mario Land 2 DX",
     "description": "Play Super Mario Land 2 DX for free in your browser.",
@@ -5410,16 +4918,6 @@
     "src": "/games/dragonballorigins.html"
   },
   {
-    "id": "ageofwar2",
-    "title": "Age of War 2",
-    "description": "Play Age of War 2 for free in your browser.",
-    "category": "Action",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/ageofwar2.html"
-  },
-  {
     "id": "superstreetfighter2thenewchallengers",
     "title": "Super Street Fighter 2 - The New Challengers",
     "description": "Play Super Street Fighter 2 - The New Challengers for free in your browser.",
@@ -5428,16 +4926,6 @@
     "addedAt": "2024-11-21T00:00:00.000Z",
     "popularity": 70,
     "src": "/games/superstreetfighter2thenewchallengers.html"
-  },
-  {
-    "id": "basketballfrvr",
-    "title": "Basketball FRVR",
-    "description": "Play Basketball FRVR for free in your browser.",
-    "category": "Sports",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/basketballfrvr.html"
   },
   {
     "id": "fridaynightfunkinmaginagematches",
@@ -5490,16 +4978,6 @@
     "addedAt": "2024-11-21T00:00:00.000Z",
     "popularity": 70,
     "src": "/games/sharingteenagemutantninjaturtles1.html"
-  },
-  {
-    "id": "dasharena",
-    "title": "Dash Arena",
-    "description": "Play Dash Arena for free in your browser.",
-    "category": "Multiplayer",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/dasharena.html"
   },
   {
     "id": "idlefootballmanager",
@@ -5790,16 +5268,6 @@
     "src": "/games/pokemonswordandshieldultimateplus.html"
   },
   {
-    "id": "sonicscorchedquest",
-    "title": "Sonic Scorched Quest",
-    "description": "Play Sonic Scorched Quest for free in your browser.",
-    "category": "Adventure",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/sonicscorchedquest.html"
-  },
-  {
     "id": "1on1soccer",
     "title": "1 On 1 Soccer",
     "description": "Play 1 On 1 Soccer for free in your browser.",
@@ -5843,16 +5311,6 @@
     "src": "/games/magetoweridledefense.html"
   },
   {
-    "id": "basketballlegends",
-    "title": "Basketball Legends",
-    "description": "Play Basketball Legends for free in your browser.",
-    "category": "Sports",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/basketballlegends.html"
-  },
-  {
     "id": "legoindianajones2theadventurecontinues",
     "title": "Lego Indiana Jones 2 - the Adventure Continues",
     "description": "Play Lego Indiana Jones 2 - the Adventure Continues for free in your browser.",
@@ -5863,16 +5321,6 @@
     "addedAt": "2024-11-21T00:00:00.000Z",
     "popularity": 70,
     "src": "/games/legoindianajones2theadventurecontinues.html"
-  },
-  {
-    "id": "floodrunner4",
-    "title": "Flood Runner 4",
-    "description": "Play Flood Runner 4 for free in your browser.",
-    "category": "Casual",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/floodrunner4.html"
   },
   {
     "id": "ragdollrunners",
@@ -5995,16 +5443,6 @@
     "addedAt": "2024-11-21T00:00:00.000Z",
     "popularity": 70,
     "src": "/games/sonicbattle.html"
-  },
-  {
-    "id": "bigtowertinysquare",
-    "title": "Big Tower Tiny Square",
-    "description": "Play Big Tower Tiny Square for free in your browser.",
-    "category": "Arcade",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/bigtowertinysquare.html"
   },
   {
     "id": "bubbletanks",
@@ -6595,16 +6033,6 @@
     "src": "/games/superstreetfighteriiturborevival.html"
   },
   {
-    "id": "dragonballzsupersonicwarriors2",
-    "title": "Dragon Ball Z - Supersonic Warriors 2",
-    "description": "Play Dragon Ball Z - Supersonic Warriors 2 for free in your browser.",
-    "category": "Adventure",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/dragonballzsupersonicwarriors2.html"
-  },
-  {
     "id": "sonicinsupermario64plus",
     "title": "Sonic in Super Mario 64 Plus",
     "description": "Play Sonic in Super Mario 64 Plus for free in your browser.",
@@ -6655,16 +6083,6 @@
     "src": "/games/darkstalkersthenightwarriors.html"
   },
   {
-    "id": "blockysnakes",
-    "title": "Blocky Snakes",
-    "description": "Play Blocky Snakes for free in your browser.",
-    "category": "Puzzle",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/blockysnakes.html"
-  },
-  {
     "id": "finalfantasysonicxepisode1",
     "title": "Final Fantasy Sonic X Episode 1",
     "description": "Play Final Fantasy Sonic X Episode 1 for free in your browser.",
@@ -6673,18 +6091,6 @@
     "addedAt": "2024-11-21T00:00:00.000Z",
     "popularity": 70,
     "src": "/games/finalfantasysonicxepisode1.html"
-  },
-  {
-    "id": "cookieclickermodmenu",
-    "title": "Cookie Clicker Mod Menu",
-    "description": "Play Cookie Clicker Mod Menu for free in your browser.",
-    "category": "Strategy",
-    "tags": [
-      "clicker"
-    ],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/cookieclickermodmenu.html"
   },
   {
     "id": "hoverracerdrive",
@@ -6705,16 +6111,6 @@
     "addedAt": "2024-11-21T00:00:00.000Z",
     "popularity": 70,
     "src": "/games/dinorunmarathonofdoom.html"
-  },
-  {
-    "id": "footballbros",
-    "title": "Football Bros",
-    "description": "Play Football Bros for free in your browser.",
-    "category": "Sports",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/footballbros.html"
   },
   {
     "id": "legendofzeldathespirittracks",
@@ -6919,16 +6315,6 @@
     "src": "/games/monemeraldbattleparadise.html"
   },
   {
-    "id": "castlewarsmodern",
-    "title": "Castle Wars Modern",
-    "description": "Play Castle Wars Modern for free in your browser.",
-    "category": "Action",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/castlewarsmodern.html"
-  },
-  {
     "id": "streetfighteralpha3",
     "title": "Street Fighter Alpha 3",
     "description": "Play Street Fighter Alpha 3 for free in your browser.",
@@ -6979,16 +6365,6 @@
     "src": "/games/trollfacequest6.html"
   },
   {
-    "id": "plantsvszombiesmodded",
-    "title": "Plants vs Zombies Modded",
-    "description": "Play Plants vs Zombies Modded for free in your browser.",
-    "category": "Multiplayer",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/plantsvszombiesmodded.html"
-  },
-  {
     "id": "stickduelsthewar",
     "title": "Stick Duels: The War",
     "description": "Play Stick Duels: The War for free in your browser.",
@@ -7017,16 +6393,6 @@
     "addedAt": "2024-11-21T00:00:00.000Z",
     "popularity": 70,
     "src": "/games/cannonballs3d.html"
-  },
-  {
-    "id": "saszombieassault2",
-    "title": "SAS Zombie Assault 2",
-    "description": "Play SAS Zombie Assault 2 for free in your browser.",
-    "category": "Arcade",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/saszombieassault2.html"
   },
   {
     "id": "supermarioallstars",
@@ -7207,16 +6573,6 @@
     "addedAt": "2024-11-21T00:00:00.000Z",
     "popularity": 70,
     "src": "/games/portaldefenderstowerdefence.html"
-  },
-  {
-    "id": "ducklifebattle",
-    "title": "Duck Life Battle",
-    "description": "Play Duck Life Battle for free in your browser.",
-    "category": "Multiplayer",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/ducklifebattle.html"
   },
   {
     "id": "kingoffighters2003",
@@ -7439,16 +6795,6 @@
     "src": "/games/supermariobrosremastered.html"
   },
   {
-    "id": "blockthepig",
-    "title": "Block the Pig",
-    "description": "Play Block the Pig for free in your browser.",
-    "category": "Puzzle",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/blockthepig.html"
-  },
-  {
     "id": "sonicthehedgehog2b",
     "title": "Sonicthehedgehog2B",
     "description": "Play Sonicthehedgehog2B for free in your browser.",
@@ -7467,16 +6813,6 @@
     "addedAt": "2024-11-21T00:00:00.000Z",
     "popularity": 70,
     "src": "/games/trollfacequest4.html"
-  },
-  {
-    "id": "callofbattle",
-    "title": "Call of Battle",
-    "description": "Play Call of Battle for free in your browser.",
-    "category": "Multiplayer",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/callofbattle.html"
   },
   {
     "id": "hollowknightsilksongdemake",
@@ -7549,16 +6885,6 @@
     "src": "/games/8ballclassic.html"
   },
   {
-    "id": "blockydemolitionderby",
-    "title": "Blocky Demolition Derby",
-    "description": "Play Blocky Demolition Derby for free in your browser.",
-    "category": "Puzzle",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/blockydemolitionderby.html"
-  },
-  {
     "id": "trollfacequest13",
     "title": "Troll Face Quest 13",
     "description": "Play Troll Face Quest 13 for free in your browser.",
@@ -7577,16 +6903,6 @@
     "addedAt": "2024-11-21T00:00:00.000Z",
     "popularity": 70,
     "src": "/games/trollfacequest2.html"
-  },
-  {
-    "id": "ballsandbricks",
-    "title": "Balls And Bricks",
-    "description": "Play Balls And Bricks for free in your browser.",
-    "category": "Arcade",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/ballsandbricks.html"
   },
   {
     "id": "worldheroes2jet",
@@ -7901,16 +7217,6 @@
     "src": "/games/supermariobros2.html"
   },
   {
-    "id": "ageofwar",
-    "title": "Age of War",
-    "description": "Play Age of War for free in your browser.",
-    "category": "Action",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/ageofwar.html"
-  },
-  {
     "id": "megamanlegends2",
     "title": "Mega Man Legends 2",
     "description": "Play Mega Man Legends 2 for free in your browser.",
@@ -7969,16 +7275,6 @@
     "addedAt": "2024-11-21T00:00:00.000Z",
     "popularity": 70,
     "src": "/games/sonicroboblast2.html"
-  },
-  {
-    "id": "chaosfaction2",
-    "title": "Chaos Faction 2",
-    "description": "Play Chaos Faction 2 for free in your browser.",
-    "category": "Action",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/chaosfaction2.html"
   },
   {
     "id": "streetfighter2turbo",
@@ -8111,16 +7407,6 @@
     "src": "/games/234playergames.html"
   },
   {
-    "id": "awesometanks2",
-    "title": "Awesome Tanks 2",
-    "description": "Play Awesome Tanks 2 for free in your browser.",
-    "category": "Arcade",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/awesometanks2.html"
-  },
-  {
     "id": "tailofthedragon",
     "title": "Tail of The Dragon",
     "description": "Play Tail of The Dragon for free in your browser.",
@@ -8179,16 +7465,6 @@
     "addedAt": "2024-11-21T00:00:00.000Z",
     "popularity": 70,
     "src": "/games/strikeforceheroes2.html"
-  },
-  {
-    "id": "antarttycoon",
-    "title": "Ant Art Tycoon",
-    "description": "Play Ant Art Tycoon for free in your browser.",
-    "category": "Strategy",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/antarttycoon.html"
   },
   {
     "id": "sonic2scorerush",
@@ -8471,16 +7747,6 @@
     "addedAt": "2024-11-21T00:00:00.000Z",
     "popularity": 70,
     "src": "/games/endlesswar7.html"
-  },
-  {
-    "id": "supermario64",
-    "title": "Super Mario 64",
-    "description": "Play Super Mario 64 for free in your browser.",
-    "category": "Adventure",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/supermario64.html"
   },
   {
     "id": "fridaynightfunkinlongestsoloever",
@@ -8965,16 +8231,6 @@
     "src": "/games/superchibiknight.html"
   },
   {
-    "id": "geometrydashlite",
-    "title": "Geometry Dash Lite",
-    "description": "Play Geometry Dash Lite for free in your browser.",
-    "category": "Arcade",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/geometrydashlite.html"
-  },
-  {
     "id": "supermariorpg",
     "title": "Super Mario Rpg",
     "description": "Play Super Mario Rpg for free in your browser.",
@@ -9119,16 +8375,6 @@
     "addedAt": "2024-11-21T00:00:00.000Z",
     "popularity": 70,
     "src": "/games/russiancardriver.html"
-  },
-  {
-    "id": "funnyshooter2",
-    "title": "Funny Shooter 2",
-    "description": "Play Funny Shooter 2 for free in your browser.",
-    "category": "Action",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/funnyshooter2.html"
   },
   {
     "id": "sflashgames",
@@ -9411,16 +8657,6 @@
     "addedAt": "2024-11-21T00:00:00.000Z",
     "popularity": 70,
     "src": "/games/fridaynightfunkinvsourpleguyv2.html"
-  },
-  {
-    "id": "plantsvszombies",
-    "title": "Plants vs. Zombies",
-    "description": "Play Plants vs. Zombies for free in your browser.",
-    "category": "Arcade",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/plantsvszombies.html"
   },
   {
     "id": "mariofnfport",
@@ -9713,16 +8949,6 @@
     "src": "/games/fridaynightfunkinvsimpostorblackbetrayal.html"
   },
   {
-    "id": "redball4",
-    "title": "Red Ball 4",
-    "description": "Play Red Ball 4 for free in your browser.",
-    "category": "Arcade",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/redball4.html"
-  },
-  {
     "id": "gunmayhemredux",
     "title": "Gun Mayhem Redux",
     "description": "Play Gun Mayhem Redux for free in your browser.",
@@ -9883,16 +9109,6 @@
     "src": "/games/towercrash3d.html"
   },
   {
-    "id": "templerun2",
-    "title": "Temple Run 2",
-    "description": "Play Temple Run 2 for free in your browser.",
-    "category": "Arcade",
-    "tags": [],
-    "addedAt": "2024-11-21T00:00:00.000Z",
-    "popularity": 70,
-    "src": "/games/templerun2.html"
-  },
-  {
     "id": "tralalerotralalaescapetungtungtungsahur",
     "title": "Tralalero Tralala Escape Tung Tung Tung Sahur",
     "description": "Play Tralalero Tralala Escape Tung Tung Tung Sahur for free in your browser.",
@@ -9961,5 +9177,201 @@
     "addedAt": "2024-11-21T00:00:00.000Z",
     "popularity": 70,
     "src": "/games/timeshooter3.html"
+  },
+  {
+    "id": "rocket-goal",
+    "title": "Rocket Goal",
+    "description": "Online multiplayer car soccer. Drive a rocket-powered car, boost into the air and smash the ball into the net in fast 1v1 and 2v2 matches.",
+    "category": "Multiplayer",
+    "tags": [
+      "car-soccer",
+      "rocket",
+      "multiplayer",
+      "3d"
+    ],
+    "addedAt": "2026-12-11",
+    "popularity": 880,
+    "src": "/games/rocket-goal.html"
+  },
+  {
+    "id": "bumper-cars-soccer",
+    "title": "Bumper Cars Soccer",
+    "description": "Car soccer in a walled arena: ram the giant ball, bump rivals off it and score before the clock runs out.",
+    "category": "Sports",
+    "tags": [
+      "car-soccer",
+      "cars",
+      "ball"
+    ],
+    "addedAt": "2026-12-11",
+    "popularity": 640,
+    "src": "/games/bumper-cars-soccer.html"
+  },
+  {
+    "id": "toasterball",
+    "title": "Toasterball",
+    "description": "Two toasters, one ball and absurd physics. A two-player car-soccer party game.",
+    "category": "Sports",
+    "tags": [
+      "car-soccer",
+      "2-player",
+      "physics"
+    ],
+    "addedAt": "2026-12-11",
+    "popularity": 560,
+    "src": "/games/toasterball.html"
+  },
+  {
+    "id": "rocketpult",
+    "title": "Rocketpult",
+    "description": "Launch a rocket-powered car off a catapult and chain boosts to fly as far as you can.",
+    "category": "Arcade",
+    "tags": [
+      "rocket",
+      "car",
+      "launch"
+    ],
+    "addedAt": "2026-12-11",
+    "popularity": 430,
+    "src": "/games/rocketpult.html"
+  },
+  {
+    "id": "super-star-car",
+    "title": "Super Star Car",
+    "description": "Arcade racing with rocket boosts, ramps and stunt-friendly tracks.",
+    "category": "Racing",
+    "tags": [
+      "cars",
+      "racing",
+      "boost"
+    ],
+    "addedAt": "2026-12-11",
+    "popularity": 470,
+    "src": "/games/super-star-car.html"
+  },
+  {
+    "id": "madalin-cars-multiplayer",
+    "title": "Madalin Cars Multiplayer",
+    "description": "Free-roam an open arena full of ramps with other players, in a garage full of supercars.",
+    "category": "Multiplayer",
+    "tags": [
+      "cars",
+      "multiplayer",
+      "open-world"
+    ],
+    "addedAt": "2026-12-11",
+    "popularity": 690,
+    "src": "/games/madalin-cars-multiplayer.html"
+  },
+  {
+    "id": "soccer-bros",
+    "title": "Soccer Bros",
+    "description": "Two-button ragdoll football for one or two players at the same keyboard.",
+    "category": "Sports",
+    "tags": [
+      "soccer",
+      "2-player",
+      "ragdoll"
+    ],
+    "addedAt": "2026-12-11",
+    "popularity": 600,
+    "src": "/games/soccer-bros.html"
+  },
+  {
+    "id": "head-soccer",
+    "title": "Head Soccer",
+    "description": "Big-headed one-on-one football with special shots and a short clock.",
+    "category": "Sports",
+    "tags": [
+      "soccer",
+      "2-player"
+    ],
+    "addedAt": "2026-12-11",
+    "popularity": 580,
+    "src": "/games/head-soccer.html"
+  },
+  {
+    "id": "soccer-skills-euro",
+    "title": "Soccer Skills Euro Cup",
+    "description": "3v3 arcade football in a walled pitch, played through a European cup run.",
+    "category": "Sports",
+    "tags": [
+      "soccer",
+      "3v3",
+      "cup"
+    ],
+    "addedAt": "2026-12-11",
+    "popularity": 520,
+    "src": "/games/soccer-skills-euro.html"
+  },
+  {
+    "id": "two-minute-football",
+    "title": "2 Minute Football",
+    "description": "Two minutes on the clock and no stoppages — arcade football at double speed.",
+    "category": "Sports",
+    "tags": [
+      "soccer",
+      "quick",
+      "2-player"
+    ],
+    "addedAt": "2026-12-11",
+    "popularity": 450,
+    "src": "/games/two-minute-football.html"
+  },
+  {
+    "id": "slope-2-player",
+    "title": "Slope 2 Player",
+    "description": "The endless neon slope, split-screen: two players ride the same track until one falls.",
+    "category": "Multiplayer",
+    "tags": [
+      "2-player",
+      "endless",
+      "3d"
+    ],
+    "addedAt": "2026-12-11",
+    "popularity": 720,
+    "src": "/games/slope-2-player.html"
+  },
+  {
+    "id": "wrestle-bros",
+    "title": "Wrestle Bros",
+    "description": "Floppy two-player wrestling — grab, slam and pin your friend in a tiny ring.",
+    "category": "Multiplayer",
+    "tags": [
+      "2-player",
+      "ragdoll",
+      "fighting"
+    ],
+    "addedAt": "2026-12-11",
+    "popularity": 610,
+    "src": "/games/wrestle-bros.html"
+  },
+  {
+    "id": "bearsus",
+    "title": "Bearsus",
+    "description": "Wobbly bear fighting for one or two players, with a roster of bears and silly physics.",
+    "category": "Multiplayer",
+    "tags": [
+      "2-player",
+      "fighting",
+      "physics"
+    ],
+    "addedAt": "2026-12-11",
+    "popularity": 540,
+    "src": "/games/bearsus.html"
+  },
+  {
+    "id": "shredsauce",
+    "title": "Shredsauce",
+    "description": "Open skatepark sandbox: learn tricks, build lines and session the ramps.",
+    "category": "Sports",
+    "tags": [
+      "skate",
+      "sandbox",
+      "3d"
+    ],
+    "addedAt": "2026-12-11",
+    "popularity": 500,
+    "src": "/games/shredsauce.html"
   }
 ]
