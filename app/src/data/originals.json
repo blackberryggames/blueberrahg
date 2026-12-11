@@ -1,0 +1,66 @@
+[
+  {
+    "id": "berry-snake",
+    "title": "Berry Snake",
+    "description": "Steer the snake, eat strawberries and don't run into yourself. It speeds up as you grow.",
+    "category": "Arcade",
+    "tags": [
+      "snake",
+      "classic",
+      "original"
+    ],
+    "addedAt": "2026-11-18",
+    "popularity": 640,
+    "src": "/games/berry-snake.html",
+    "original": true
+  },
+  {
+    "id": "brick-patch",
+    "title": "Brick Patch",
+    "description": "Bounce the ball off your paddle and clear every row of bricks. Five levels, three lives.",
+    "category": "Arcade",
+    "tags": [
+      "breakout",
+      "bricks",
+      "original"
+    ],
+    "addedAt": "2026-11-19",
+    "popularity": 520,
+    "src": "/games/brick-patch.html",
+    "original": true
+  },
+  {
+    "id": "chess-opus",
+    "title": "Chess Opus",
+    "description": "Play chess online against friends with room codes, chat while you play, climb the Elo leaderboard and pick a board theme.",
+    "category": "Strategy",
+    "tags": [
+      "chess",
+      "multiplayer",
+      "online",
+      "board",
+      "original"
+    ],
+    "addedAt": "2026-11-23",
+    "popularity": 990,
+    "src": "/games/chess-opus.html",
+    "original": true
+  },
+  {
+    "id": "pinewood-hotels",
+    "title": "Pinewood Hotels",
+    "description": "Work the night desk at a remote hotel in November 1999 and survive until morning. Low-poly 3D horror with voiced characters and 2-player co-op.",
+    "category": "Adventure",
+    "tags": [
+      "horror",
+      "3d",
+      "co-op",
+      "multiplayer",
+      "original"
+    ],
+    "addedAt": "2026-11-24",
+    "popularity": 985,
+    "src": "/games/pinewood-hotels.html",
+    "original": true
+  }
+]
