@@ -10,6 +10,74 @@
 <html lang="en-us">
 <head>
   <base href="https://cdn.jsdelivr.net/gh/bubbls/UGS-Assets@main/arcade-volley/">
+<script>
+/* blueberryg: Unity .unityweb files are gzip-compressed and the CDN serves them
+   without a Content-Encoding header, so Unity reports "file is corrupt, or
+   compression was misconfigured". Decompress them in the page instead.
+   Loaded after merge.js so merged multi-part buffers pass through here too. */
+(function () {
+  var UW = /\.unityweb(\?|$)/i;
+  function isUW(u) { try { return UW.test(String(u).split('#')[0]); } catch (e) { return false; } }
+  function isGzip(b) { return b.length > 2 && b[0] === 0x1f && b[1] === 0x8b; }
+  function ctypeFor(u) { return /\.wasm\.unityweb/i.test(u) ? 'application/wasm' : 'application/octet-stream'; }
+
+  async function gunzip(buf) {
+    if (typeof DecompressionStream === 'undefined') return buf;
+    var s = new Blob([buf]).stream().pipeThrough(new DecompressionStream('gzip'));
+    return await new Response(s).arrayBuffer();
+  }
+
+  var origFetch = window.fetch;
+  window.fetch = async function (input, init) {
+    var url = typeof input === 'string' ? input : (input && input.url) || String(input);
+    var res = await origFetch.call(this, input, init);
+    if (!isUW(url) || !res || !res.ok) return res;
+    var buf = await res.arrayBuffer();
+    if (!isGzip(new Uint8Array(buf, 0, Math.min(4, buf.byteLength)))) {
+      return new Response(buf, { status: 200, statusText: 'OK',
+        headers: { 'Content-Type': ctypeFor(url), 'Content-Length': String(buf.byteLength) } });
+    }
+    var out = await gunzip(buf);
+    return new Response(out, { status: 200, statusText: 'OK',
+      headers: { 'Content-Type': ctypeFor(url), 'Content-Length': String(out.byteLength) } });
+  };
+
+  // Older Unity loaders (UnityLoader.js) use XHR rather than fetch.
+  var OrigXHR = window.XMLHttpRequest;
+  window.XMLHttpRequest = function () {
+    var xhr = new OrigXHR(), open = xhr.open, send = xhr.send, url = '';
+    xhr.open = function (m, u) { url = u; return open.apply(this, arguments); };
+    xhr.send = function () {
+      if (!isUW(url)) return send.apply(this, arguments);
+      var self = this, args = arguments;
+      var onload = function () {
+        var r = self.response;
+        if (!(r instanceof ArrayBuffer) || !isGzip(new Uint8Array(r, 0, Math.min(4, r.byteLength)))) return;
+        return gunzip(r).then(function (out) {
+          Object.defineProperty(self, 'response', { value: out, configurable: true });
+        });
+      };
+      // decompress before handing control back to the loader
+      var rsc = null;
+      Object.defineProperty(self, 'onreadystatechange', {
+        configurable: true,
+        get: function () { return rsc; },
+        set: function (fn) {
+          rsc = function () {
+            if (self.readyState === 4 && self.status === 200) {
+              var p = onload();
+              if (p && p.then) return p.then(function () { fn.call(self); });
+            }
+            return fn.call(self);
+          };
+        },
+      });
+      return send.apply(this, args);
+    };
+    return xhr;
+  };
+})();
+</script>
   <meta charset="utf-8" />
   <title>bum game</title>
   <style>

@@ -6,12 +6,68 @@
 
 <html lang="en-us">
   <base href="https://cdn.jsdelivr.net/gh/bubbls/UGS-Assets@main/drift-hunters/">
+<script>window.blueberrygSplit = { "dh.data.unityweb": { from: 0, count: 7 } };</script>
+<script>
+/* blueberryg: this game's large assets are split into 0-indexed .partN siblings
+   upstream, which the shared merge.js (1-indexed) cannot reassemble. Fetch the
+   parts, join them, and hand the loader a blob URL — the real XHR does the rest,
+   so progress events and the loader's own decompression work unchanged. */
+(function () {
+  var SPLIT = window.blueberrygSplit || {};
+  var cache = {};
+  function key(u) { return String(u).split('#')[0].split('?')[0].split('/').pop(); }
+  function spec(u) { return SPLIT[key(u)]; }
+
+  function blobFor(url) {
+    var k = key(url);
+    if (cache[k]) return cache[k];
+    var s = SPLIT[k], dir = String(url).split('#')[0].split('?')[0];
+    dir = dir.slice(0, dir.length - k.length);
+    var jobs = [];
+    for (var i = s.from; i < s.from + s.count; i++) {
+      jobs.push(fetch(dir + k + '.part' + i).then(function (r) {
+        if (!r.ok) throw new Error('part ' + r.url + ' -> ' + r.status);
+        return r.arrayBuffer();
+      }));
+    }
+    cache[k] = Promise.all(jobs).then(function (bufs) {
+      return URL.createObjectURL(new Blob(bufs, { type: 'application/octet-stream' }));
+    });
+    return cache[k];
+  }
+
+  var OrigOpen = XMLHttpRequest.prototype.open;
+  var OrigSend = XMLHttpRequest.prototype.send;
+  XMLHttpRequest.prototype.open = function (method, url) {
+    this.__bbUrl = url; this.__bbMethod = method;
+    return OrigOpen.apply(this, arguments);
+  };
+  XMLHttpRequest.prototype.send = function (body) {
+    var self = this, url = this.__bbUrl;
+    if (!url || !spec(url)) return OrigSend.apply(this, arguments);
+    blobFor(url).then(function (b) {
+      OrigOpen.call(self, self.__bbMethod || 'GET', b, true);
+      OrigSend.call(self, body);
+    }).catch(function (e) {
+      console.error('[blueberryg] split asset failed:', e);
+      OrigSend.call(self, body);
+    });
+  };
+
+  var origFetch = window.fetch.bind(window);
+  window.fetch = function (input, init) {
+    var url = typeof input === 'string' ? input : (input && input.url) || String(input);
+    if (!spec(url) || /\.part\d+(\?|$)/.test(url)) return origFetch(input, init);
+    return blobFor(url).then(function (b) { return origFetch(b, init); });
+  };
+})();
+</script>
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
     <title>Google</title>
     <meta name="description" content="Drift Hunters is an online 3D car drifting game. Race on multiple challenging racetracks and customize your cars.">
-    <script type="text/javascript" src="/cloak.js"></script>
+    
   <meta name="robots" content="noindex,nofollow" />
     <style>
       body {

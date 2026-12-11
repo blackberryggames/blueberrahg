@@ -6,8 +6,10 @@ import { useFavorites } from '../lib/storage';
 /** At most one badge per tile, strongest signal first. */
 function badgeFor(game) {
   if (game.original) return ['original', 'Original'];
-  if (game.hot) return ['hot', 'Hot'];
+  // "New" outranks "Hot": a game added this week has not earned a popularity
+  // badge yet, and it drops back to Hot once it leaves the newest set.
   if (game.fresh) return ['new', 'New'];
+  if (game.hot) return ['hot', 'Hot'];
   return null;
 }
 

@@ -293,30 +293,7 @@ function rewriteURL(original) {
 	<script src="https://www.gstatic.com/firebasejs/10.9.0/firebase-firestore-compat.js"></script>
 	<script src="https://www.gstatic.com/firebasejs/10.9.0/firebase-auth-compat.js"></script>
 	<script src="https://www.gstatic.com/firebasejs/10.9.0/firebase-analytics-compat.js"></script>
-	<script type="module">
-		// For Firebase JS SDK v7.20.0 and later, measurementId is optional
-const firebaseConfig = {
- apiKey: "AIzaSyA9QsG-2FEAj-kXVPhc9uxKBHbSCxg9Cl4",
- authDomain: "battle-karts.firebaseapp.com",
- projectId: "battle-karts",
- storageBucket: "battle-karts.firebasestorage.app",
- messagingSenderId: "568397893700",
- appId: "1:568397893700:web:215d11059ce72d4f5bec11",
- measurementId: "G-WS1029LDKW"
-};
-		if(firebaseConfig ){
-			window.dataLayer = window.dataLayer || [];
-			window.gtag = function () { window.dataLayer.push(arguments); }
-
-			window.gtag("config", firebaseConfig.measurementId, {
-			  cookie_domain: window.location.hostname,
-			  cookie_flags: "SameSite=None;Secure",
-			});
-			// Initialize Firebase
-			const app = firebase.initializeApp(firebaseConfig);
-			//const auth = getAuth(app);
-		}
-	</script>
+	
 	<script>
 		function firebaseSetUserProperties(props) {
 			firebase.analytics().setUserProperties(props);
@@ -329,6 +306,6 @@ const firebaseConfig = {
 		}
 	</script>
 	
-<script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"version":"2024.11.0","token":"7aa564ef6af14bc2822f8b6f902775d5","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+
 </body>	
 </html>

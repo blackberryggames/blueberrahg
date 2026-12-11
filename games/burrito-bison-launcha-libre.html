@@ -12,6 +12,20 @@
     <title>Burrito Bison</title>
     
     <base href="https://cdn.jsdelivr.net/gh/bubbls/UGS-Assets@main/BurritoBison-main/">
+<!-- blueberryg: large assets are split into .partN siblings upstream; merge.js reassembles them. -->
+<script>
+  window.fileMergerConfig = {
+    files: [
+          { name: "burrito-bison-ll.asm.code.unityweb", parts: 2 },
+          { name: "burrito-bison-ll.asm.framework.unityweb", parts: 1 },
+          { name: "burrito-bison-ll.asm.memory.unityweb", parts: 1 },
+          { name: "burrito-bison-ll.data.unityweb", parts: 2 }
+    ],
+    basePath: "",
+    debug: false
+  };
+</script>
+<script src="https://cdn.jsdelivr.net/gh/bubbls/UGS-Assets@main/merge.js"></script>
     
     <style>
         html, body {

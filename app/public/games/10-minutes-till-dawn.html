@@ -9,19 +9,26 @@
 <html lang="en-us">
   <head>
 <base href="https://cdn.jsdelivr.net/gh/bubbls/UGS-Assets@main/10minutestilldawn/">
+<!-- blueberryg: large assets are split into .partN siblings upstream; merge.js reassembles them. -->
+<script>
+  window.fileMergerConfig = {
+    files: [
+          { name: "10MinutesTillDawnWebGL.data.unityweb", parts: 2 },
+          { name: "10MinutesTillDawnWebGL.wasm.code.unityweb", parts: 2 },
+          { name: "10MinutesTillDawnWebGL.wasm.framework.unityweb", parts: 1 }
+    ],
+    basePath: "Build/",
+    debug: false
+  };
+</script>
+<script src="https://cdn.jsdelivr.net/gh/bubbls/UGS-Assets@main/merge.js"></script>
 
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-7FN7LEVWXD"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'G-7FN7LEVWXD');
-    </script>
+    
+    
 
     <title>10 Minutes Till Dawn | Seraph</title>
     <link rel="shortcut icon" href="../../images/ico.ico" type="image/x-icon">
-    <script src="../../storage/js/cloak.js"></script>
+    
 
     <meta charset="utf-8" />
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />

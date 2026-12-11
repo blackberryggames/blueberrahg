@@ -198,21 +198,6 @@
     "sourceFile": "cl2048.html"
   },
   {
-    "id": "minecraft-1-8-8",
-    "title": "Minecraft 1.8.8",
-    "description": "Mine, craft and build in a blocky survival sandbox.",
-    "category": "Adventure",
-    "tags": [
-      "sandbox",
-      "survival",
-      "building"
-    ],
-    "addedAt": "2026-07-24",
-    "popularity": 762,
-    "src": "/games/minecraft-1-8-8.html",
-    "sourceFile": "EaglercraftX 1.8.8(u29).html"
-  },
-  {
     "id": "friday-night-funkin",
     "title": "Friday Night Funkin'",
     "description": "Win rap battles by hitting the arrows on beat.",
@@ -9373,5 +9358,195 @@
     "addedAt": "2026-12-11",
     "popularity": 500,
     "src": "/games/shredsauce.html"
+  },
+  {
+    "id": "bullet-force-multiplayer",
+    "title": "Bullet Force Multiplayer",
+    "description": "Team deathmatch, gun game and free-for-all across modern maps. Customise your loadout, then drop into live lobbies.",
+    "category": "Multiplayer",
+    "tags": [
+      "fps",
+      "shooter",
+      "online",
+      "3d"
+    ],
+    "addedAt": "2026-12-11",
+    "popularity": 840,
+    "src": "/games/bullet-force-multiplayer.html",
+    "sourceFile": "bullet-force-multiplayer.html"
+  },
+  {
+    "id": "chicken-gun",
+    "title": "Chicken Gun",
+    "description": "Armed chickens battle it out in 5v5 team matches. Daft weapons, serious aim, and cars you can hijack mid-fight.",
+    "category": "Multiplayer",
+    "tags": [
+      "fps",
+      "shooter",
+      "online",
+      "funny"
+    ],
+    "addedAt": "2026-12-11",
+    "popularity": 760,
+    "src": "/games/chicken-gun.html",
+    "sourceFile": "chicken-gun.html"
+  },
+  {
+    "id": "speed-stars",
+    "title": "Speed Stars",
+    "description": "A sprinting game about rhythm, not mashing. Alternate your keys in time to keep a ragdoll runner upright at full tilt.",
+    "category": "Sports",
+    "tags": [
+      "running",
+      "ragdoll",
+      "timing",
+      "athletics"
+    ],
+    "addedAt": "2026-12-11",
+    "popularity": 720,
+    "src": "/games/speed-stars.html",
+    "sourceFile": "speed-stars.html"
+  },
+  {
+    "id": "iron-snout",
+    "title": "Iron Snout",
+    "description": "A pig fights off an endless queue of wolves. Punch, kick and throw in every direction — you never need to move your feet.",
+    "category": "Action",
+    "tags": [
+      "fighting",
+      "endless",
+      "reflex",
+      "funny"
+    ],
+    "addedAt": "2026-12-11",
+    "popularity": 690,
+    "src": "/games/iron-snout.html",
+    "sourceFile": "iron-snout.html"
+  },
+  {
+    "id": "line-rider",
+    "title": "Line Rider",
+    "description": "Draw a track and watch a sledder ride it. No score and no timer — just you, a pencil and gravity.",
+    "category": "Puzzle",
+    "tags": [
+      "drawing",
+      "physics",
+      "sandbox",
+      "classic"
+    ],
+    "addedAt": "2026-12-11",
+    "popularity": 650,
+    "src": "/games/line-rider.html",
+    "sourceFile": "line-rider.html"
+  },
+  {
+    "id": "jelly-mario",
+    "title": "Jelly Mario",
+    "description": "World 1-1 as you remember it, except everything is made of jelly. The physics are the joke and the challenge.",
+    "category": "Adventure",
+    "tags": [
+      "physics",
+      "parody",
+      "platformer",
+      "funny"
+    ],
+    "addedAt": "2026-12-11",
+    "popularity": 640,
+    "src": "/games/jelly-mario.html",
+    "sourceFile": "jelly-mario.html"
+  },
+  {
+    "id": "icy-purple-head",
+    "title": "Icy Purple Head",
+    "description": "Slide a block of ice through tight levels, switching between slippery and sticky to reach the door.",
+    "category": "Puzzle",
+    "tags": [
+      "physics",
+      "levels",
+      "logic"
+    ],
+    "addedAt": "2026-12-11",
+    "popularity": 520,
+    "src": "/games/icy-purple-head.html",
+    "sourceFile": "icy-purple-head.html"
+  },
+  {
+    "id": "rolly-vortex",
+    "title": "Rolly Vortex",
+    "description": "Roll a ball down a spinning tunnel and thread the gaps. One touch, increasing speed, no brakes.",
+    "category": "Arcade",
+    "tags": [
+      "endless",
+      "reflex",
+      "tunnel",
+      "one-button"
+    ],
+    "addedAt": "2026-12-11",
+    "popularity": 500,
+    "src": "/games/rolly-vortex.html",
+    "sourceFile": "rolly-vortex.html"
+  },
+  {
+    "id": "golf-orbit",
+    "title": "Golf Orbit",
+    "description": "One swing, as far as it goes. Bounce off planets and collect upgrades to drive the ball into orbit.",
+    "category": "Sports",
+    "tags": [
+      "golf",
+      "upgrades",
+      "physics",
+      "one-button"
+    ],
+    "addedAt": "2026-12-11",
+    "popularity": 480,
+    "src": "/games/golf-orbit.html",
+    "sourceFile": "golf-orbit.html"
+  },
+  {
+    "id": "sushi-unroll",
+    "title": "Sushi Unroll",
+    "description": "Unroll each sushi piece onto its plate without overlapping. Easy to start, fiddly by level twenty.",
+    "category": "Puzzle",
+    "tags": [
+      "logic",
+      "relaxing",
+      "levels"
+    ],
+    "addedAt": "2026-12-11",
+    "popularity": 430,
+    "src": "/games/sushi-unroll.html",
+    "sourceFile": "sushi-unroll.html"
+  },
+  {
+    "id": "stack-ball",
+    "title": "Stack Ball",
+    "description": "Smash a ball down through a spinning tower of platforms. Hit the black ones and you start over.",
+    "category": "Arcade",
+    "tags": [
+      "smashing",
+      "tower",
+      "reflex",
+      "one-button"
+    ],
+    "addedAt": "2026-12-11",
+    "popularity": 610,
+    "src": "/games/stack-ball.html",
+    "sourceFile": "stack-ball.html"
+  },
+  {
+    "id": "poor-bunny",
+    "title": "Poor Bunny",
+    "description": "Grab carrots while the level fills with spikes, saws and lasers. Survive solo or scrap with a friend.",
+    "category": "Arcade",
+    "tags": [
+      "platformer",
+      "survival",
+      "2-player",
+      "local-co-op"
+    ],
+    "addedAt": "2026-12-11",
+    "popularity": 560,
+    "src": "/games/poor-bunny.html",
+    "sourceFile": "poor-bunny.html"
   }
 ]

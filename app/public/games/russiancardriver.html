@@ -9,6 +9,17 @@
 <html lang="en-us">
   <head>
     <base href="https://cdn.jsdelivr.net/gh/bubbls/UGS-Assets@main/russian-cardriver/">
+<!-- blueberryg: large assets are split into .partN siblings upstream; merge.js reassembles them. -->
+<script>
+  window.fileMergerConfig = {
+    files: [
+          { name: "rcd_hd_sept_26.data.unityweb", parts: 4 }
+    ],
+    basePath: "Build/",
+    debug: false
+  };
+</script>
+<script src="https://cdn.jsdelivr.net/gh/bubbls/UGS-Assets@main/merge.js"></script>
      <meta charset="utf-8">
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
   <body>

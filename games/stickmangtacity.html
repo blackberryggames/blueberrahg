@@ -8,6 +8,17 @@
 
 <html lang="en-us">
 <base href="https://cdn.jsdelivr.net/gh/bubbls/UGS-Assets@main/STICKMAN%20GTA/">
+<!-- blueberryg: large assets are split into .partN siblings upstream; merge.js reassembles them. -->
+<script>
+  window.fileMergerConfig = {
+    files: [
+          { name: "game.data.unityweb", parts: 3 }
+    ],
+    basePath: "Build/",
+    debug: false
+  };
+</script>
+<script src="https://cdn.jsdelivr.net/gh/bubbls/UGS-Assets@main/merge.js"></script>
 <head>
   <meta charset="utf-8">
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8">

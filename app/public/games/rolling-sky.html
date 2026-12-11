@@ -8,6 +8,20 @@
 
 <html lang="en-us">
 <base href="https://cdn.jsdelivr.net/gh/bubbls/UGS-Assets@main/rolling-sky/">
+<!-- blueberryg: large assets are split into .partN siblings upstream; merge.js reassembles them. -->
+<script>
+  window.fileMergerConfig = {
+    files: [
+          { name: "WebGL.asm.code.unityweb", parts: 2 },
+          { name: "WebGL.asm.framework.unityweb", parts: 1 },
+          { name: "WebGL.asm.memory.unityweb", parts: 1 },
+          { name: "WebGL.data.unityweb", parts: 1 }
+    ],
+    basePath: "Build/",
+    debug: false
+  };
+</script>
+<script src="https://cdn.jsdelivr.net/gh/bubbls/UGS-Assets@main/merge.js"></script>
 <head>
   <meta charset="utf-8" />
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
@@ -162,7 +176,7 @@
 <body>
   <div id="gameContainer"></div>
   <script src="rocket-loader.min.js" data-cf-settings="8b0564566a358200863a102b-|49" defer></script>
-  <script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"version":"2024.11.0","token":"800f0389d5704166b29b19cb44996109","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+  
 </body>
 
 </html>
